@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak — Bengkel Fas Bekasi</title>
+    <meta name="description" content="Hubungi Bengkel Fas Bekasi untuk jadwal servis mobil. Lokasi: Jl. Raya Bekasi-Cikarang No. 123. Telepon: (021) 1234-5678">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon.png">
+</head>
+<body class="loading">
+    <header><div class="container"><nav class="navbar">
+        <a href="index.html" class="logo">Bengkel<span> Fas</span></a>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Beranda</a></li>
+            <li><a href="about.html" class="nav-link">Tentang Kami</a></li>
+            <li><a href="services.html" class="nav-link">Layanan</a></li>
+            <li><a href="contact.html" class="nav-link active">Kontak</a></li>
+        </ul>
+        <div class="menu-toggle"><span></span><span></span><span></span></div>
+    </nav></div></header>
+
+    <section class="hero" style="padding: 3rem 1rem;">
+        <div class="container">
+            <h1>Hubungi Kami</h1>
+            <p>Siap melayani kebutuhan servis mobil Anda. Hubungi kami untuk jadwal atau konsultasi.</p>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Informasi Kontak</h2>
+                <p>Kami siap membantu kebutuhan mobil Anda</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>📍 Alamat</h3>
+                    <ul>
+                        <li>Jl. Raya Bekasi–Cikarang No. 123</li>
+                        <li>Bekasi, Jawa Barat 17510</li>
+                    </ul>
+                    <h3>📞 Telepon</h3>
+                    <ul>
+                        <li>(021) 1234-5678</li>
+                        <li>WhatsApp: +62 812-3456-7890</li>
+                    </ul>
+                    <h3>📧 Email</h3>
+                    <ul>
+                        <li>info@bengkelfasbekasi.com</li>
+                    </ul>
+                    <h3>⏰ Jam Operasional</h3>
+                    <ul>
+                        <li>Senin–Minggu: 08.00–20.00</li>
+                        <li>Layanan Darurat 24/7</li>
+                    </ul>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Layanan yang Dibutuhkan</label>
+                            <select id="service" name="service">
+                                <option value="">Pilih layanan...</option>
+                                <option value="servis-ringan">Servis Ringan & Ganti Oli</option>
+                                <option value="reparasi-mesin">Reparasi Mesin</option>
+                                <option value="servis-ac">Servis AC Mobil</option>
+                                <option value="body-repair">Body Repair & Painting</option>
+                                <option value="maintenance">Maintenance Berkala</option>
+                                <option value="servis-elektrikal">Servis Elektrikal</option>
+                                <option value="lainnya">Lainnya</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan / Pertanyaan *</label>
+                            <textarea id="message" name="message" placeholder="Silakan tuliskan pesan Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Map ===== -->
+    <section>
+        <div class="container">
+            <div class="map-wrapper">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31690.93886700459!2d106.821538!3d-6.2498468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698d6a3f3a0d8f%3A0x50300b8c800c0c0!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid"
+                    width="100%" height="400" style="border:0; border-radius: var(--radius);" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Bengkel Fas Bekasi</h4>
+                    <p>Jasa servis mobil terpercaya di Bekasi sejak 2016. Kami berkomitmen memberikan pelayanan terbaik dengan harga kompetitif.</p>
+                    <div class="social-links">
+                        <a href="#"><img src="https://cdn-icons-png.flaticon.com/24/124/124010.png" alt="Facebook" width="20"></a>
+                        <a href="#"><img src="https://cdn-icons-png.flaticon.com/24/174/174858.png" alt="Instagram" width="20"></a>
+                        <a href="#"><img src="https://cdn-icons-png.flaticon.com/24/124/124020.png" alt="WhatsApp" width="20"></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="services.html">Servis Ringan</a></li>
+                        <li><a href="services.html">Reparasi Mesin</a></li>
+                        <li><a href="services.html">Servis AC</a></li>
+                        <li><a href="services.html">Body Repair</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                        <li><a href="services.html">Layanan</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>📍 Jl. Raya Bekasi–Cikarang No. 123</li>
+                        <li>📞 (021) 1234-5678</li>
+                        <li>📧 info@bengkelfasbekasi.com</li>
+                        <li>⏰ Senin–Minggu: 08.00–20.00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Bengkel Fas Bekasi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
