@@ -1138,6 +1138,704 @@ footer {
     box-shadow: 0 20px 40px rgba(14, 165, 233, 0.35), 0 8px 16px rgba(0, 0, 0, 0.15);
 }
 
+/* ===== Floating WhatsApp Button ===== */
+.wa-float {
+    position: fixed;
+    bottom: 88px;
+    right: 24px;
+    width: 56px;
+    height: 56px;
+    background: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.45);
+    z-index: 998;
+    transition: var(--transition);
+}
+
+.wa-float:hover {
+    transform: scale(1.1);
+    background: #1ebe5b;
+    color: #fff;
+    box-shadow: 0 12px 30px rgba(37, 211, 102, 0.55);
+}
+
+/* Pulse effect ring */
+.wa-float::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2px solid #25d366;
+    animation: wa-ring 2s ease-out infinite;
+}
+
+@keyframes wa-ring {
+    0% { transform: scale(1); opacity: 0.8; }
+    100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* ===== Pricing Table ===== */
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.price-card {
+    background: var(--glass-dark);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.price-card.featured {
+    border-color: rgba(16, 185, 129, 0.4);
+    background: rgba(16, 185, 129, 0.08);
+}
+
+.price-card.featured::before {
+    content: 'Paling Laris';
+    position: absolute;
+    top: 18px;
+    right: -34px;
+    transform: rotate(45deg);
+    background: var(--gradient-accent);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 4px 40px;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(14, 165, 233, 0.4);
+}
+
+.price-card .price-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    line-height: 1;
+}
+
+.price-card h3 {
+    color: var(--light);
+    margin-bottom: 0.5rem;
+}
+
+.price-card .price-desc {
+    color: var(--gray);
+    font-size: 0.9rem;
+    flex: 1;
+    margin-bottom: 1.25rem;
+}
+
+.price-card .price-amount {
+    font-size: 1.6rem;
+    font-weight: 800;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.25rem;
+}
+
+.price-card .price-note {
+    color: var(--gray);
+    font-size: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.price-card .btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+/* ===== Booking Form ===== */
+.booking-wrap {
+    max-width: 700px;
+    margin-inline: auto;
+}
+
+.booking-note {
+    text-align: center;
+    color: var(--gray);
+    background: var(--glass-dark);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.booking-note a {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.booking-grid .form-group--full {
+    grid-column: 1 / -1;
+}
+
+#bookingForm .form-group {
+    margin-bottom: 1.25rem;
+}
+
+#bookingForm label {
+    display: block;
+    color: var(--gray-light);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    background: var(--glass-dark);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--light-80);
+    transition: var(--transition);
+}
+
+#bookingForm input:focus,
+#bookingForm select:focus,
+#bookingForm textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.2);
+}
+
+#bookingForm textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+@media (max-width: 600px) {
+    .booking-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .wa-float {
+        bottom: 84px;
+        right: 16px;
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* ===== Gallery ===== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.gallery-card {
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--glass-border);
+    transition: var(--transition);
+    min-height: 220px;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(14, 165, 233, 0.4);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(0.9);
+    transition: var(--transition);
+}
+
+.gallery-card:hover img {
+    transform: scale(1.05);
+    filter: saturate(1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(15, 23, 42, 0.95));
+    display: flex;
+    align-items: flex-end;
+    padding: 1.25rem;
+}
+
+.gallery-overlay h3 {
+    color: var(--light);
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.gallery-overlay span {
+    display: block;
+    color: var(--primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-top: 0.2rem;
+}
+
+/* ===== FAQ Accordion ===== */
+.faq-wrap {
+    max-width: 800px;
+    margin-inline: auto;
+}
+
+.faq-item {
+    background: var(--glass-dark);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-sm);
+    margin-bottom: 1rem;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.faq-item.open {
+    border-color: rgba(14, 165, 233, 0.4);
+}
+
+.faq-q {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    background: transparent;
+    border: none;
+    color: var(--light);
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.faq-q:hover {
+    color: var(--primary);
+}
+
+.faq-q .faq-icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--glass);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: var(--transition);
+    color: var(--primary);
+}
+
+.faq-item.open .faq-icon {
+    transform: rotate(45deg);
+    background: var(--gradient-primary);
+    color: #fff;
+}
+
+.faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.faq-a p {
+    padding: 0 1.5rem 1.25rem;
+    color: var(--gray-light);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ===== Testimonials Grid ===== */
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.testimonial-card-mini {
+    background: var(--glass-dark);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonial-card-mini:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(14, 165, 233, 0.4);
+}
+
+.stars {
+    color: #f59e0b;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+.testimonial-card-mini p {
+    font-style: italic;
+    color: var(--gray-light);
+    font-size: 0.95rem;
+    flex: 1;
+    margin-bottom: 1.25rem;
+}
+
+.testimonial-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    border-top: 1px solid rgba(146, 165, 184, 0.15);
+    padding-top: 1rem;
+}
+
+.testimonial-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.testimonial-meta .t-name {
+    color: var(--light);
+    font-weight: 600;
+}
+
+.testimonial-meta .t-service {
+    color: var(--gray);
+    font-size: 0.8rem;
+}
+
+/* ===== Blog ===== */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.blog-card {
+    background: var(--glass-dark);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(14, 165, 233, 0.4);
+}
+
+.blog-thumb {
+    height: 180px;
+    background: var(--gradient-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.blog-thumb::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(300px 200px at 20% 0%, rgba(14, 165, 233, 0.2), transparent 60%);
+}
+
+.blog-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.blog-cat {
+    display: inline-block;
+    background: var(--glass);
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-pill);
+    align-self: flex-start;
+    margin-bottom: 0.75rem;
+}
+
+.blog-body h3 {
+    color: var(--light);
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.blog-body p {
+    color: var(--gray);
+    font-size: 0.9rem;
+    flex: 1;
+    margin-bottom: 1rem;
+}
+
+.blog-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--gray);
+    font-size: 0.8rem;
+    border-top: 1px solid rgba(146, 165, 184, 0.15);
+    padding-top: 1rem;
+}
+
+.blog-meta a {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.blog-meta a:hover {
+    color: var(--accent);
+}
+
+/* ===== Price Calculator ===== */
+.calc-wrap {
+    max-width: 780px;
+    margin-inline: auto;
+    background: var(--glass-dark);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.calc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.calc-group label {
+    display: block;
+    color: var(--gray-light);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+}
+
+.calc-group select {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    background: var(--glass-dark);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--light-80);
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.calc-group select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.2);
+}
+
+.calc-result {
+    background: var(--glass);
+    border: 1px dashed var(--glass-border);
+    border-radius: var(--radius-sm);
+    padding: 1.25rem;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+.calc-result .calc-label {
+    color: var(--gray);
+    font-size: 0.85rem;
+}
+
+.calc-result .calc-amount {
+    font-size: 2rem;
+    font-weight: 800;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.2;
+}
+
+.calc-result .calc-note {
+    color: var(--gray);
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+}
+
+.calc-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1.25rem;
+}
+
+@media (max-width: 600px) {
+    .calc-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== Price Table ===== */
+.price-table-wrap {
+    max-width: 900px;
+    margin-inline: auto;
+    overflow-x: auto;
+    background: var(--glass-dark);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.price-table thead th {
+    background: rgba(14, 165, 233, 0.08);
+    color: var(--primary);
+    text-align: left;
+    padding: 1rem 1.25rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.price-table tbody td {
+    padding: 0.9rem 1.25rem;
+    color: var(--gray-light);
+    border-bottom: 1px solid rgba(146, 165, 184, 0.12);
+    font-size: 0.95rem;
+}
+
+.price-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.price-table tbody tr:hover {
+    background: rgba(14, 165, 233, 0.05);
+}
+
+.price-table .p-name {
+    color: var(--light);
+    font-weight: 600;
+}
+
+.price-table .p-price {
+    color: var(--accent);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* ===== Price Note Box ===== */
+.price-note-box {
+    max-width: 900px;
+    margin-inline: auto;
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    padding: 1.5rem 2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.price-note-box .note-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.price-note-box h3 {
+    color: var(--light);
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+}
+
+.price-note-box p {
+    color: var(--gray-light);
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+
+
 
 
 
