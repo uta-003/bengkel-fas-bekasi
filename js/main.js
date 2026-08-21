@@ -1,4 +1,4 @@
-/* ===== Modern JavaScript for Bengkel Fas Bekasi ===== */
+﻿/* ===== Modern JavaScript for Bengkel Fas Bekasi ===== */
 
 document.addEventListener('DOMContentLoaded', function() {
     // ===== Loading Animation =====
@@ -221,7 +221,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const statusEl = document.querySelector('#booking-status');
             if (statusEl) {
                 statusEl.style.display = 'block';
-                statusEl.style.borderColor = 'rgba(16, 185, 129, 0.5)';
+                statusEl.style.borderColor = 'rgba(138, 36, 75, 0.5)';
                 statusEl.style.color = 'var(--accent)';
                 statusEl.innerHTML = '✅ Permintaan booking Anda sudah disiapkan di WhatsApp. ' +
                     'Kirim pesan tersebut untuk konfirmasi jadwal Anda. Terima kasih!';
